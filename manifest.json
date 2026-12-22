@@ -1,43 +1,43 @@
 {
-    "schema":  1,
-    "tag":  "v1.1",
-    "updated_at":  "2026-12-10T14:19:09Z",
-    "apps":  {
-                 "zkcontrol_android":  {
-                                           "version":  "2.16",
-                                           "version_code":  16,
-                                           "url":  "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/ZKControl.apk",
-                                           "sha256":  "f9bad723e4ed1599ba8c335cdbf583f74996be93475bffd74c1e9882265035eb",
-                                           "size":  1460364,
-                                           "notes":  "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
-                                       },
-                 "morning":  {
-                                 "version":  "1.1.0",
-                                 "url":  "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/Morning-Attendance.exe",
-                                 "sha256":  "6cbbf8e29b58b94759d508becabe90f287ce13e5371cc31f3826c04961c3a22e",
-                                 "size":  20198472,
-                                 "notes":  "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
-                             },
-                 "evening":  {
-                                 "version":  "1.1.0",
-                                 "url":  "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/Evening-Shift.exe",
-                                 "sha256":  "cdb3c064864497521f6b6e5c18922366fb0f13813cb50046a01819e8c84f1b94",
-                                 "size":  20167529,
-                                 "notes":  "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
-                             },
-                 "device":  {
-                                "version":  "1.1.0",
-                                "url":  "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/ZK-Device-Manager.exe",
-                                "sha256":  "087bfc74d13ec8198e1ca0bbb4a33a6533f24413957e8b8cfc0b7109fc637dc7",
-                                "size":  20313683,
-                                "notes":  "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
-                            },
-                 "transfer":  {
-                                  "version":  "2.1.0",
-                                  "url":  "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/Data-Transfer.exe",
-                                  "sha256":  "7334a6d2720ee31bb5fe2f58221ee11d17844df1b55e9890f3e9f674f2facb13",
-                                  "size":  145920,
-                                  "notes":  "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
-                              }
-             }
+  "schema": 1,
+  "tag": "v1.3.0",
+  "updated_at": "2026-12-22T16:06:01Z",
+  "apps": {
+    "zkcontrol_android": {
+      "version": "2.16",
+      "version_code": 16,
+      "url": "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/ZKControl.apk",
+      "sha256": "f9bad723e4ed1599ba8c335cdbf583f74996be93475bffd74c1e9882265035eb",
+      "size": 1460364,
+      "notes": "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
+    },
+    "morning": {
+      "version": "1.3.0",
+      "url": "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.3.0/Morning-Attendance.exe",
+      "sha256": "32ec21263ea82e2f5471ffecf30c089bf5e437ca00366167b2992ec684d0b739",
+      "size": 20334796,
+      "notes": "تحديث v1.3.0: منشئ التقارير المخصصة (يومي/شهري/فترة) بتصدير Excel وPDF مع تكرار الترويسة والتوقيعات، المزامنة الثنائية بين القاعدتين، سجل أيام التفتيش، نوافذ الأذونات التلقائية، وتطابق تداخل ساعات الاستثناءات."
+    },
+    "evening": {
+      "version": "1.3.0",
+      "url": "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.3.0/Evening-Shift.exe",
+      "sha256": "064cdb942ec9d030944f435c739f0b2d08323c1923f0b573ce84605f445678c7",
+      "size": 20301777,
+      "notes": "تحديث v1.3.0: منشئ التقارير المخصصة (يومي/شهري/فترة) بتصدير Excel وPDF مع تكرار الترويسة والتوقيعات، المزامنة الثنائية بين القاعدتين، سجل أيام التفتيش، نوافذ الأذونات التلقائية، وتطابق تداخل ساعات الاستثناءات."
+    },
+    "device": {
+      "version": "1.1.0",
+      "url": "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/ZK-Device-Manager.exe",
+      "sha256": "087bfc74d13ec8198e1ca0bbb4a33a6533f24413957e8b8cfc0b7109fc637dc7",
+      "size": 20313683,
+      "notes": "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
+    },
+    "transfer": {
+      "version": "2.1.0",
+      "url": "https://github.com/Deadman220/zk-attendance-releases/releases/download/v1.1/Data-Transfer.exe",
+      "sha256": "7334a6d2720ee31bb5fe2f58221ee11d17844df1b55e9890f3e9f674f2facb13",
+      "size": 145920,
+      "notes": "تحديث مع دعم التحقق التلقائي والتحديث عبر الإنترنت (OTA)."
+    }
+  }
 }
